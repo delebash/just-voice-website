@@ -3,7 +3,7 @@ import { existsSync, readFileSync } from "node:fs";
 import starlight from "@astrojs/starlight";
 import { defineConfig } from "astro/config";
 
-const base = "/justvoice-website";
+const base = "/just-voice-website";
 
 const tocFile = new URL("./src/data/docs-toc.json", import.meta.url);
 const toc = JSON.parse(readFileSync(tocFile, "utf8"));
@@ -18,11 +18,11 @@ if (hasGuide("whats-new") && !toc.some(({ items }) => items.some(({ slug }) => s
 
 export default defineConfig({
   site: "https://delebash.github.io",
-  base: "/justvoice-website",
+  base: "/just-voice-website",
   redirects: {
     "/docs/": `${base}/docs/getting-started/`,
     // The release guide links to JustWrite's model reference by a relative Markdown path.
-    "/docs/models/": "https://delebash.github.io/justwrite-website/docs/models/",
+    "/docs/models/": "https://delebash.github.io/just-write-website/docs/models/",
     "/docs/2026-10-01-audiocpp-switch/": "https://github.com/delebash/just-voice/blob/v0.1.0/docs/plans/2026-10-01-audiocpp-switch.md",
   },
   integrations: [
