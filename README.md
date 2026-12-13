@@ -1,6 +1,6 @@
 # JustVoice website
 
-The public website for [JustVoice](https://github.com/delebash/JustVoice). [Visit the site](https://delebash.github.io/justvoice-website/).
+The public website for [JustVoice](https://github.com/delebash/just-voice). [Visit the site](https://delebash.github.io/justvoice-website/).
 
 ## Development
 

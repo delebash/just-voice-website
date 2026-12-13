@@ -50,7 +50,7 @@ export const site = {
 };
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
-const repo = "https://github.com/delebash/JustVoice";
+const repo = "https://github.com/delebash/just-voice";
 const guide = (slug) => `${base}/docs/${slug}/`;
 
 export const routes = {

@@ -23,14 +23,15 @@ export default defineConfig({
     "/docs/": `${base}/docs/getting-started/`,
     // The release guide links to JustWrite's model reference by a relative Markdown path.
     "/docs/models/": "https://delebash.github.io/justwrite-website/docs/models/",
-    "/docs/2026-10-01-audiocpp-switch/": "https://github.com/delebash/JustVoice/blob/v0.1.0/docs/plans/2026-10-01-audiocpp-switch.md",
+    "/docs/2026-10-01-audiocpp-switch/": "https://github.com/delebash/just-voice/blob/v0.1.0/docs/plans/2026-10-01-audiocpp-switch.md",
   },
   integrations: [
     starlight({
       title: "JustVoice",
       description: "JustVoice user guide",
+      logo: { src: "./src/assets/mark.png" },
       favicon: "/icon.png",
-      social: [{ icon: "github", label: "GitHub", href: "https://github.com/delebash/JustVoice" }],
+      social: [{ icon: "github", label: "GitHub", href: "https://github.com/delebash/just-voice" }],
       sidebar: [
         { label: "Overview", link: "/" },
         { label: "Features", link: "/features/" },

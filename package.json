@@ -1,5 +1,5 @@
 {
-  "name": "justvoice-website",
+  "name": "just-voice-website",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -23,8 +23,7 @@
     "sharp": false
   },
   "justSite": {
-    "appRepo": "delebash/JustVoice",
-    "appDir": "../JustVoice",
+    "appRepo": "delebash/just-voice",
     "siteRepo": "delebash/justvoice-website"
   }
 }

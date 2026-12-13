@@ -59,4 +59,4 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-The app icon and screenshots are from [JustVoice](https://github.com/delebash/JustVoice).
+The app icon and screenshots are from [JustVoice](https://github.com/delebash/just-voice).
